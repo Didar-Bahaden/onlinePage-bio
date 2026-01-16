@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trendy Finds - Bio Link</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Language Switcher -->
+    <div class="lang-switcher">
+        <select id="langSelect" aria-label="Select Language">
+            <option value="ku">کوردی</option>
+            <option value="ar">عربي</option>
+            <option value="en">English</option>
+        </select>
+    </div>
+
+    <div class="container">
+        <header>
+            <img src="logo.png" alt="Trendy Finds Logo" class="logo">
+            <h1>
+                <span class="lang-ku">ترێندی فایندس</span>
+                <span class="lang-ar hidden">تريندي فايندز</span>
+                <span class="lang-en hidden">Trendy Finds</span>
+            </h1>
+            <p class="description">
+                <span class="lang-ku">باشترین کاڵاکان بە باشترین نرخ. هەموو ئەوەی دەتەوێت لێرە دەست دەکەوێت.</span>
+                <span class="lang-ar hidden">أفضل المنتجات بأفضل الأسعار. كل ما تحتاجه تجده هنا.</span>
+                <span class="lang-en hidden">Top products at best prices. Everything you need is right here.</span>
+            </p>
+        </header>
+
+        <!-- Product Slider -->
+        <section class="slider-container">
+            <h2 class="section-title">
+                <span class="lang-ku">تایبەتمەندییەکانمان</span>
+                <span class="lang-ar hidden">مميزاتنا</span>
+                <span class="lang-en hidden">Our Specialties</span>
+            </h2>
+            <div class="slider-wrapper">
+                <div class="slider" id="productSlider">
+                    <div class="slide">
+                        <img src="product1.png" alt="Product 1">
+                        <div class="slide-caption">
+                            <span class="lang-ku">ئێکسسوارات</span>
+                            <span class="lang-ar hidden">إكسسوارات</span>
+                            <span class="lang-en hidden">Accessories</span>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="product2.png" alt="Product 2">
+                        <div class="slide-caption">
+                            <span class="lang-ku">ئەلیکترۆنی</span>
+                            <span class="lang-ar hidden">إلكترونيات</span>
+                            <span class="lang-en hidden">Electronics</span>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="product3.png" alt="Product 3">
+                        <div class="slide-caption">
+                            <span class="lang-ku">پێڵاو</span>
+                            <span class="lang-ar hidden">أحذية</span>
+                            <span class="lang-en hidden">Footwear</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-dots" id="sliderDots"></div>
+            </div>
+        </section>
+
+        <main>
+            <!-- Social Media Links -->
+            <a href="#" class="link-card" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-instagram"></i>
+                <span class="lang-ku">ئینستاگرام</span>
+                <span class="lang-ar hidden">إنستغرام</span>
+                <span class="lang-en hidden">Instagram</span>
+            </a>
+            
+            <a href="#" class="link-card" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-facebook-f"></i>
+                <span class="lang-ku">فەیسبووک</span>
+                <span class="lang-ar hidden">فيسبوك</span>
+                <span class="lang-en hidden">Facebook</span>
+            </a>
+
+            <a href="#" class="link-card" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-snapchat-ghost"></i>
+                <span class="lang-ku">سناپ چات</span>
+                <span class="lang-ar hidden">سناب شات</span>
+                <span class="lang-en hidden">Snapchat</span>
+            </a>
+            
+            <a href="#" class="link-card" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="lang-ku">داواکردنی ئۆنلاین</span>
+                <span class="lang-ar hidden">طلب عبر الإنترنت</span>
+                <span class="lang-en hidden">Order Online</span>
+            </a>
+
+            <!-- Contact Actions -->
+            <div class="contact-actions">
+                <a href="https://wa.me/9647500000000" class="action-btn whatsapp">
+                    <i class="fab fa-whatsapp"></i> 
+                    <span class="lang-ku">واتسئەپ</span>
+                    <span class="lang-ar hidden">واتساب</span>
+                    <span class="lang-en hidden">WhatsApp</span>
+                </a>
+                <a href="tel:+9647500000000" class="action-btn phone">
+                    <i class="fas fa-phone-alt"></i> 
+                    <span class="lang-ku">تەلەفۆن</span>
+                    <span class="lang-ar hidden">هاتف</span>
+                    <span class="lang-en hidden">Call Now</span>
+                </a>
+            </div>
+
+        </main>
+
+        <footer>
+            <p>
+                <span class="lang-ku">&copy; 2026 ترێندی فایندس.</span>
+                <span class="lang-ar hidden">&copy; 2026 تريندي فايندز.</span>
+                <span class="lang-en hidden">&copy; 2026 Trendy Finds.</span>
+                <br><small>Created by Linkfolio</small>
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        // Language Logic
+        const langSelect = document.getElementById('langSelect');
+        const langs = ['ku', 'ar', 'en'];
+
+        langSelect.addEventListener('change', (e) => {
+            const selectedLang = e.target.value;
+            langs.forEach(lang => {
+                document.querySelectorAll(`.lang-${lang}`).forEach(el => el.classList.add('hidden'));
+            });
+            document.querySelectorAll(`.lang-${selectedLang}`).forEach(el => el.classList.remove('hidden'));
+            if (selectedLang === 'ku') {
+                document.documentElement.lang = 'ckb';
+                document.documentElement.dir = 'rtl';
+            } else if (selectedLang === 'ar') {
+                document.documentElement.lang = 'ar';
+                document.documentElement.dir = 'rtl';
+            } else {
+                document.documentElement.lang = 'en';
+                document.documentElement.dir = 'ltr';
+            }
+        });
+
+        // Slider Logic
+        const slider = document.getElementById('productSlider');
+        const slides = slider.querySelectorAll('.slide');
+        const dotsContainer = document.getElementById('sliderDots');
+        let currentSlide = 0;
+        let slideInterval;
+
+        // Create Dots
+        slides.forEach((_, index) => {
+            const dot = document.createElement('div');
+            dot.classList.add('dot');
+            if (index === 0) dot.classList.add('active');
+            dot.addEventListener('click', () => scrollToSlide(index));
+            dotsContainer.appendChild(dot);
+        });
+
+        const dots = dotsContainer.querySelectorAll('.dot');
+
+        function scrollToSlide(index) {
+            currentSlide = index;
+            // Calculate scroll position
+            const slideWidth = slider.clientWidth * 0.82; // 80% width + gap roughly
+            const gap = 16; // 1rem
+            const scrollPos = index * (slideWidth + gap); 
+            
+            // Or simpler: scroll to element
+            // But since css snap is on, we can just scroll to the slide's offsetLeft
+            // We need to account for padding/centering logic
+             // Let's use behavior smooth
+            slides[index].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+
+            updateDots(index);
+            resetAutoPlay();
+        }
+
+        function updateDots(index) {
+            dots.forEach(dot => dot.classList.remove('active'));
+            dots[index].classList.add('active');
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % slides.length;
+            scrollToSlide(currentSlide);
+        }
+
+        function startAutoPlay() {
+            slideInterval = setInterval(nextSlide, 3000);
+        }
+
+        function resetAutoPlay() {
+            clearInterval(slideInterval);
+            startAutoPlay();
+        }
+
+        // Initialize
+        startAutoPlay();
+
+        // Listen for manual scroll to update dots
+        let isScrolling;
+        slider.addEventListener('scroll', () => {
+            window.clearTimeout(isScrolling);
+            isScrolling = setTimeout(() => {
+                // Find closest slide center to slider center
+                const sliderCenter = slider.scrollLeft + slider.clientWidth / 2;
+                let closestIndex = 0;
+                let closestDist = Infinity;
+
+                slides.forEach((slide, index) => {
+                    const slideCenter = slide.offsetLeft + slide.clientWidth / 2;
+                    const dist = Math.abs(sliderCenter - slideCenter);
+                    if (dist < closestDist) {
+                        closestDist = dist;
+                        closestIndex = index;
+                    }
+                });
+                if (currentSlide !== closestIndex) {
+                    currentSlide = closestIndex;
+                    updateDots(currentSlide);
+                }
+            }, 66); // Run after scroll ends
+        });
+
+    </script>
+</body>
+</html>
